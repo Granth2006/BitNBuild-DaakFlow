@@ -50,6 +50,8 @@ from .reoptimize import reoptimize
 from .simulation import Simulator
 from .state import world
 
+import utils.transport
+import utils.session
 # Browser origins allowed for both the FastAPI CORS middleware and the
 # Socket.IO server. Defaults to the local dev frontend; override for production
 # via the CORS_ORIGINS env var (comma-separated). Because allow_credentials is
